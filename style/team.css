@@ -15,11 +15,12 @@
     position: relative;
     width: 100%;
     overflow: hidden;
-    border-radius: 6px;
     cursor: pointer;
 
     container-type: inline-size;
+    box-shadow: 4px 4px 6px rgba(110,110,110,0.45);
 }
+
 
 /* The Images */
 .grid-item img {
