@@ -56,7 +56,15 @@
 
 .popup-btn {
     display: inline-block;
-    background: #E1306C; /* Instagram pink/red */
+    /*background: #E1306C;*/ /* Instagram pink/red */
+    background: linear-gradient(
+        45deg,
+        #f09433 0%,
+        #e6683c 25%,
+        #dc2743 50%,
+        #cc2366 75%,
+        #bc1888 100%
+    );
     color: #fff;
     padding: 10px 20px;
     border-radius: 6px;
