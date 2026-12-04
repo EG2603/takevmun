@@ -1,19 +1,22 @@
+.application-list {
+    display: flex;
+    flex-direction: column;
+    width: max-content;
+    max-width: calc(100% - 6vh);
+    margin: 0 auto;
+}
+
 .application-text {
     display: flex;
     align-items: center;
     justify-content: center;
     border: 2px solid gray;
     border-radius: 16px;
-    margin: 3vh auto 0;
+    margin-top: 3vh;
     padding: 2vh;
-    font-size: 20px;
-    width: fit-content;
-    max-width: calc(100% - 6vh);
+    font-size: 3vh;
+    width: 100%;
+    box-sizing: border-box;
     user-select: none;
     transition: background-color 0.4s ease-in-out;
-}
-
-.application-text:hover {
-    transition: background-color 0.4s ease-in-out;
-    background-color: rgb(230, 236, 255);
 }
