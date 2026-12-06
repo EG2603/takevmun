@@ -29,3 +29,21 @@ a {
     margin: 5vh 5vh;
     font-size: 3.5vh;
 }
+
+footer {
+    /*border-top: 2px solid rgb(94, 215, 255);*/
+    background: linear-gradient(0deg, rgba(160, 209, 252, 1),rgba(240, 248, 255, 1));
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    place-items: center;
+    line-height: 200px;
+    vertical-align: middle;
+}
+footer div {
+    display: inline-block;
+    align-self: center;
+    justify-self: center;
+    vertical-align: middle;
+}
