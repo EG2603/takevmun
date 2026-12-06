@@ -11,7 +11,7 @@
     align-items: center;
     justify-content: center;
     border: 2px solid gray;
-    border-radius: 16px;
+    border-radius: 0px;
     margin-top: 3vh;
     padding: 2vh;
     font-size: 3vh;
@@ -19,9 +19,17 @@
     box-sizing: border-box;
     user-select: none;
     transition: background 0.4s ease-in-out;
+    transition: box-shadow 0.4s ease-in-out;
+    background: linear-gradient(0deg, rgba(181, 199, 255, 0.2),rgba(181, 199, 255, 0.4)50%,rgba(181, 199, 255, 0.2)50%,rgba(181, 199, 255, 0.0));
 }
 
 .application-text:hover {
     transition: background 0.4s ease-in-out;
-    background: linear-gradient(90deg, rgba(230, 236, 255, 1),rgba(230, 236, 255, 0.75)25%,rgba(230, 236, 255, 0.60)25%,rgba(230, 236, 255, 0.45));
+    background: linear-gradient(0deg, rgba(181, 199, 255, 0.7),rgba(181, 199, 255, 0.9)50%,rgba(181, 199, 255, 0.7)50%,rgba(181, 199, 255, 0.4));
+}
+
+.application-text:active {
+    transition: box-shadow 0.05s ease-in-out;
+    box-shadow: inset 4px 4px 5px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(0deg, rgba(181, 199, 255, 0.7),rgba(181, 199, 255, 0.9)45%,rgba(181, 199, 255, 0.7)45%,rgba(181, 199, 255, 0.4));
 }
