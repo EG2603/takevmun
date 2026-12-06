@@ -118,11 +118,17 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 12px 16px;
+    padding: 10px 8px 10px 10px;
     font-weight: bold;
     font-size: 14px;
     border-bottom: 1px solid #d0e1f9;
     color: #333;
+}
+
+.notification-header > span:last-child {
+    display: flex;
+    align-items: center;
+    gap: 0px;
 }
 
 .mark-all-read {
@@ -131,11 +137,23 @@
     color: #1e00e1;
     font-size: 12px;
     cursor: pointer;
+    white-space: nowrap;
 }
 
 .mark-all-read:hover {
     text-decoration: underline;
 }
+
+.rss-button {
+    background: none;
+    border: none;
+    height: 18px;
+}
+
+.rss-button-image {
+    height: 100%;
+}
+
 
 /* List container */
 .notification-list {

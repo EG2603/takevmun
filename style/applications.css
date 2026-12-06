@@ -18,10 +18,10 @@
     width: 100%;
     box-sizing: border-box;
     user-select: none;
-    transition: background-color 0.4s ease-in-out;
+    transition: background 0.4s ease-in-out;
 }
 
 .application-text:hover {
-    transition: background-color 0.4s ease-in-out;
-    background-color: rgb(230, 236, 255);
+    transition: background 0.4s ease-in-out;
+    background: linear-gradient(90deg, rgba(230, 236, 255, 1),rgba(230, 236, 255, 0.75)25%,rgba(230, 236, 255, 0.60)25%,rgba(230, 236, 255, 0.45));
 }
