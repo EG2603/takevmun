@@ -6,7 +6,7 @@
     margin: 0 auto;
 }
 
-.application-text {
+.application-button {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -23,13 +23,22 @@
     background: linear-gradient(0deg, rgba(181, 199, 255, 0.2),rgba(181, 199, 255, 0.4)50%,rgba(181, 199, 255, 0.2)50%,rgba(181, 199, 255, 0.0));
 }
 
-.application-text:hover {
+.application-button:hover {
     transition: background 0.4s ease-in-out;
     background: linear-gradient(0deg, rgba(181, 199, 255, 0.7),rgba(181, 199, 255, 0.9)50%,rgba(181, 199, 255, 0.7)50%,rgba(181, 199, 255, 0.4));
 }
 
-.application-text:active {
+.application-button:active {
     transition: box-shadow 0.05s ease-in-out;
-    box-shadow: inset 4px 4px 5px rgba(0, 0, 0, 0.3);
+    box-shadow: inset 0.4vh 0.4vh 5px rgba(0, 0, 0, 0.3);
     background: linear-gradient(0deg, rgba(181, 199, 255, 0.7),rgba(181, 199, 255, 0.9)45%,rgba(181, 199, 255, 0.7)45%,rgba(181, 199, 255, 0.4));
+}
+
+.application-text {
+    position: relative;
+}
+
+.application-text:active {
+    top: 0.4vh;
+    left: 0.4vh;
 }
