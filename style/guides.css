@@ -1,0 +1,47 @@
+.password-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: fit-content;
+    max-width: calc(100% - 40px);
+    margin: 10vh auto;
+    font-size: 3.5vh;
+    gap: 20px;
+}
+
+.password-container p {
+    margin: 0 0;
+}
+
+.password-container input {
+    width: 50%;
+    font-size: 2.5vh;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: gray;
+    outline: none;
+    letter-spacing: 0.15em;
+}
+
+.password-container input:focus {
+    border-color: rgb(64, 64, 64);
+}
+
+.password-container button {
+    font-size: 2.5vh;
+    background-color: white;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.password-container button:hover {
+    background-color: rgb(248, 248, 248);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}

@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="style/global.css">
     <link rel="stylesheet" href="style/navbar.css">
     <link rel="stylesheet" href="style/popup.css">
+    <link rel="stylesheet" href="style/guides.css">
 </head>
 <body>
     <div class="navbar">
@@ -54,9 +55,11 @@
         </div>
     </div>
 
-    <div class="temporary-text">
-        Çalışma rehberleri henüz paylaşılmamıştır.
-    </div>
+    <form class="password-container" onsubmit="event.preventDefault(); checkPassword();">
+        <p>Komiteniz için size verilen şifreyi girin:</p>
+        <input type="password" id="password-input">
+        <button type="submit">Gönder</button>
+    </form>
 
     <div id="instagram-popup" class="popup-overlay" style="display: none;">
         <div class="popup-content">
@@ -69,5 +72,6 @@
 
     <script src="script/global.js"></script>
     <script src="script/notify.js"></script>
+    <script src="script/guides.js"></script>
 </body>
 </html>

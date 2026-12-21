@@ -1,6 +1,13 @@
 // Central Notification Data Source (Use real ISO timestamps or Date objects)
 const NOTIFICATIONS_DATA = [
     {
+        id: "5",
+        title: "Çalışma rehberleri paylaşıldı!",
+        message: "Komitenizin çalışma rehberine size verilecek şifreyle ulaşabilirsiniz.",
+        link: "guides.html",
+        date: "2026-12-21T24:00:00"
+    },
+    {
         id: "4",
         title: "Komite başkanlığı ve basın ekibi için başvurularımız açıldı!",
         message: "Komite başkanlığı/başkan yardımcılığı (chair/co-chair) ve basın ekibi (press) için başvuru formlarımız paylaşılmıştır.",
