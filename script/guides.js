@@ -14,15 +14,13 @@ const encryptedGuides = [
 async function checkPassword() {
     const passwordInput = document.getElementById('password-input');
     const password = passwordInput.value;
-
     if (!password) return;
 
-    // Try decrypting each guide with the entered password
     for (const encrypted of encryptedGuides) {
         const url = await decryptLink(encrypted, password);
-        if (url) {
-            window.open(url, "_blank");
+        if (url && /^https?:\/\//i.test(url)) {
             passwordInput.value = '';
+            window.location.assign(url);
             return;
         }
     }
@@ -30,7 +28,6 @@ async function checkPassword() {
     alert("Geçersiz şifre!");
     passwordInput.value = '';
 }
-
 
 async function decryptLink(encryptedBase64, password) {
     try {
