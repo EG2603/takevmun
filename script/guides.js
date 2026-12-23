@@ -1,5 +1,8 @@
 // Encrypted guide links
 const encryptedGuides = [
+    "Hg/czRvbTycXI0X8b940yXePHRjLmxZEUC1fYxTV43Ue8LYDFpdd59ftlXzHM29cNbXxf+Qieodc/eNClauhyaSh0wYBLAB+BzemWZYnCUFN3B/JQ0an0O8uO+glvWoU8KqFAOcbQMCIZEKXsw==", // UNWOMEN
+    "pmWmBuy3mpZF5UQIize1HPKVf9kaJCCGcxcRGPzA8KcT/x28j1V+8djntGKQ3pmGR5EpdFbgDysov8dhOYe1UoAkLE9LxU5kBF/9nuV91iEoQJ2RTdDqaNBQMouWqab8NmXXuScwh5QlJdN6hA==", // OCHA
+    "ceIToAS4CROtc2xRoAu6Hsfh1bjPGgAX24I8WmyXmYzLuZvaaDgrCmLB32p4UvvezAWh4CIv8NbS4KHdX+P382fPZU9jbqLdwqU8fIvEUS5IBw/V4rJtS1eH313fHZYYN0mrJLd8Tcsg2YtjrA==", // JCC
     "H4nuJ1qnSizj1Kn51u16gCJQ8UoKHs15/m8V8NB/IlQggIkujKC5h9H1SNOu3Uci5xqg2cgBjaaYXGuJ/w/uts0ljCzQ0KYBkcGi7qYa9StmG4nTx90CVeNKCFgjgM4EReGzdwkVHgnJItjj5A==", // Saglik
     "1ZusBIQqbOVIofLfznzLRw4VY0eE1kmQhOJAg0dtdf3EHe76wKXM1sgjDwlalEw53kw/+qolsBZqwRqEplbcmkPlE13+wJrxoCyS1KdYegna5AiIrkyjORJ0BvSH0vOujz6Ak88RrT/O24vs+g==", // Guvenlik
     "O3q6bTQ354hrCdpGPvwAcy5/8Hjj+HK4StTQJkSISYFJXUF2oG/Zzgn14RNkQX1QcOK3RogcOcldLpFDEcQCKqAYNd5sT+2czbG87UwHt63BnLX8pFcNaVfyciodifq3OLmw5+CqUogBaKmjOg==", // EKOSOS
