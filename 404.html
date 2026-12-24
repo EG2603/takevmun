@@ -12,12 +12,45 @@
             
         </div>
         <div id="error">
-            <h1><img src="res/global/not-found.png">Page not found</h1>
+            <h1><img id="icon" src="res/global/not-found.png"><span id="heading">Page not found</span></h1>
             <hr>
-            This page does not exist on this server.
-            <a href="index.html" style="text-decoration: none; color: inherit; font-family: Verdana, Arial, sans-serif;"><div class="application-button"><div class="application-text">
+            <p id="message2">This page does not exist on this server.</p>
+            <a id="link" href="index.html" style="text-decoration: none; color: inherit; font-family: Verdana, Arial, sans-serif;"><div class="application-button"><div class="application-text">
                 Return Home</div>
             </div></a>
         </div>
     </body>
+    <script>
+        const script = document.createElement('script');
+script.src = `data:text/javascript;base64,${encoded}`;
+document.body.appendChild(script);
+
+    </script>
+    <script>
+        const path = window.location.pathname;
+        const message1 = document.getElementById("heading");
+
+        if (path.includes("/4034")) {
+            message1.textContent = "Page found!";
+            document.title = "MIKU MIKU BEAM!!!"
+            document.getElementById("message2").textContent = "There is in fact a 404 page here!"
+            document.getElementById("icon").src = "res/global/found.png";
+        } else if (path.includes("/404")) {
+            message1.textContent = "not found";
+            document.title = "OoOoOo dess knight!"
+            document.getElementById("message2").textContent = "there is nothing here"
+            document.getElementById("icon").src = "res/global/no.png";
+            document.getElementById("link").remove();
+            const a = document.createElement("a");
+            a.href = "403.html"
+            a.textContent = "return"
+            document.getElementById("error").appendChild(a)
+            var link = document.querySelector("link[rel*='icon']") || document.createElement('link');
+            link.type = 'image/png';
+            link.rel = 'shortcut icon';
+            link.href = 'res/global/found.png';
+            document.getElementsByTagName('head')[0].appendChild(link);
+            
+        }
+    </script>
 </html>
